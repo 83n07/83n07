@@ -10,16 +10,7 @@ with a focus on aerospace and industrial MRO applications.
 
 ---
 
-## Current Work
 
-**AMS-Calib** — A full-stack ROS2/Qt6 application for automated 
-multi-sensor calibration of industrial robot arms, developed as part 
-of a PhD research project at THWS. The system handles intrinsic, 
-extrinsic, multi-camera, hand-eye, and camera-IMU calibration from 
-a single interface, with autonomous robot motion generation and 
-embedded RViz visualisation.
-
-Project page: [robotik.thws.de/forschung/projekte/ams-calib](https://robotik.thws.de/forschung/projekte/ams-calib)
 
 ---
 
